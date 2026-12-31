@@ -1,5 +1,11 @@
 # @mkbabb/bbnf-lang
 
+## 0.3.1
+
+### Patch Changes
+
+- Releases are published from GitHub without a stored token. Nothing in the code changed.
+
 ## 0.3.0
 
 ### Minor Changes
